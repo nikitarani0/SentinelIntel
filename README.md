@@ -66,6 +66,6 @@ Start at 20 for a valid normalised indicator; add up to 30 for multiple distinct
 ```bash
 uvicorn sentinelintel.api:app --reload
 ```
-Open http://127.0.0.1:8000/docs. Endpoints: `/health`, `/status`, `/indicators`, `/campaigns`, `/ingest/samples`, `/analyse`, `/reports/latest`.
+Open localhost:8000/docs. Endpoints: `/health`, `/status`, `/indicators`, `/campaigns`, `/ingest/samples`, `/analyse`, `/reports/latest`.
 
 See `docs/10_DAY_PLAN.md` and `docs/DEMO_SCRIPT.md`.
